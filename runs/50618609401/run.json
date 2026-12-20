@@ -1,0 +1,40 @@
+{
+ "run_id": "50618609401",
+ "attempt": 1,
+ "repo": "hprewa/ludwright-demo",
+ "branch": "claude/planted-no-progress-state",
+ "commit": "01ea784421636efc1eb059e278b9c44297856670",
+ "ludwright": "hprewa/ludwright@55224b86002362f67f8259bbb27a555610eb8361",
+ "jobs": {
+  "tests": "failure",
+  "web": "skipped",
+  "dev": "skipped"
+ },
+ "dev_url": "https://hprewa.github.io/ludwright-demo/dev/claude-planted-no-progress-state/",
+ "url": "https://github.com/hprewa/ludwright-demo/actions/runs/50618609401",
+ "recorded": "2026-12-20 11:23 UTC",
+ "verdict": "FAIL",
+ "reason": "tests/demo_test.gd: START not reached within 60 frames",
+ "tests": [
+  {
+   "test": "tests/demo_test.gd",
+   "project": "game",
+   "verdict": "FAIL",
+   "reason": "START not reached within 60 frames",
+   "outcome": "fail",
+   "duration_s": 1.217,
+   "godot": "4.8.stable.official.6b1d9928d",
+   "timeline": [
+    {
+     "name": "START",
+     "frame": null,
+     "reached": false,
+     "reason": "not reached within 60 frames"
+    }
+   ],
+   "log": "test1-demo_test.log",
+   "state": "test1-demo_test.state.json"
+  }
+ ],
+ "web": []
+}

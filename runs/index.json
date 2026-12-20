@@ -1,5 +1,17 @@
 [
  {
+  "run_id": "50618609401",
+  "attempt": 1,
+  "recorded": "2026-12-20 11:23 UTC",
+  "branch": "claude/planted-no-progress-state",
+  "commit": "01ea784421636efc1eb059e278b9c44297856670",
+  "verdict": "FAIL",
+  "reason": "tests/demo_test.gd: START not reached within 60 frames",
+  "url": "https://github.com/hprewa/ludwright-demo/actions/runs/50618609401",
+  "tests": "0/1",
+  "web": "0/0"
+ },
+ {
   "run_id": "50618606144",
   "attempt": 1,
   "recorded": "2026-12-20 11:23 UTC",
