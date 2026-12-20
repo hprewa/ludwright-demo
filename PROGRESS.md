@@ -7,12 +7,12 @@ what each part builds; DECISIONS.md has the reasons.
 
 ## Now
 
-- Last step: 1.3 Pin Ludwright at its step 2.15 (pull request #3).
+- Last step: 1.4 Pin Ludwright at its step 2.16 (pull request #5).
 - Next step: none. A new step is written here when Harsh asks for a change.
-- Waiting on Harsh: open this step's run in the evaluator, play the dev build of 1.3 and merge pull request #3.
-- Prod: https://hprewa.itch.io/ludwright-demo served 0de0ad3 (the merge of 1.2) when last checked, on 2026-12-20.
+- Waiting on Harsh: play the dev build of 1.4 and merge pull request #5. Issue #4 (centre the green bar) is a note from the evaluator, not yet a step.
+- Prod: https://hprewa.itch.io/ludwright-demo served 7f88b9e (the merge of 1.3) when last checked, on 2026-12-20.
 - Dev builds: https://hprewa.github.io/ludwright-demo/ lists every branch's build.
-- Runs: https://hprewa.github.io/ludwright-demo/evaluator/ has every CI run since 1.3.
+- Runs: https://hprewa.github.io/ludwright-demo/evaluator/ has every CI run since 1.3, and the planted runs Ludwright's block cards link (branches claude/planted-*, never merged).
 
 ## Part 1: Own repo
 
@@ -23,4 +23,6 @@ Status: in progress. Done when, and Harsh's gate: PLAN.md.
 - [x] 1.2 Pin Ludwright at its step 2.14, which brings its process gates: DECISIONS.md only grows at the bottom, and main takes green merges only
   - Pull request #2. CI now calls Ludwright's game workflow at 18ef453, Ludwright's main after its step 2.14, so the tests job also fails if an old line of DECISIONS.md changes. The conductor ran this step from `.ludwright/` at the pin, which clears 1.1's known limit. main's ruleset (pull requests only, game / tests, game / web and game / dev green, no force-push or deletion) is checked by `.ludwright/tools/gates.py ruleset`. Merged 2026-12-20; prod served 0de0ad3 (run 50611298816). Harsh put the ruleset on, and `gates.py ruleset` passes.
 - [x] 1.3 Pin Ludwright at its step 2.15, which brings the evaluator: every CI run recorded, checked and readable on this repo's Pages site
-  - Pull request #3. CI now calls Ludwright's game workflow at 55224b8, Ludwright's main after its step 2.15. Its new record job runs after every run, passed or not, records the run for the evaluator, plays the page to check it shows the run, and only then publishes it to gh-pages under runs/; this step's run is the first published anywhere. The dev job keeps each web play's log next to its screenshot. The Pages front page links the evaluator.
+  - Pull request #3. CI now calls Ludwright's game workflow at 55224b8, Ludwright's main after its step 2.15. Its new record job runs after every run, passed or not, records the run for the evaluator, plays the page to check it shows the run, and only then publishes it to gh-pages under runs/; this step's run is the first published anywhere. The dev job keeps each web play's log next to its screenshot. The Pages front page links the evaluator. Merged 2026-12-20; prod served 7f88b9e (run 50615195568). Harsh opened issue #4 from a note in the evaluator: it arrived prefilled with the run, its verdict and the note.
+- [x] 1.4 Pin Ludwright at its step 2.16, which brings the evaluator's fixes: a failed log ends with why, a dev build it can't reach no longer breaks the page, and screenshots are checked to load
+  - Pull request #5. CI now calls Ludwright's game workflow at 16d9b98, Ludwright's main after its step 2.16. The seven claude/planted-* branches stay as they are, unmerged, for the block cards.

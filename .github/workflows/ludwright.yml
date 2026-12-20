@@ -12,7 +12,7 @@ on:
 jobs:
   game:
     # Ludwright's main after its step 2.14
-    uses: hprewa/ludwright/.github/workflows/game.yml@55224b86002362f67f8259bbb27a555610eb8361
+    uses: hprewa/ludwright/.github/workflows/game.yml@16d9b9807983477a752d07e2b44259a94e85369f
     permissions:
       contents: write
     secrets:
