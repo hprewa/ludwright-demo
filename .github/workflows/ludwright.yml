@@ -1,0 +1,19 @@
+name: ludwright
+
+# Ludwright's checks and deploys for this game (hprewa/ludwright, .github/workflows/game.yml),
+# at a pinned Ludwright commit: the game's tests, a web export, a dev build on GitHub Pages for
+# every branch, and prod on itch.io for main. ludwright.json says where the game, its tests and
+# its itch.io page are. To use a newer Ludwright, change the commit after the @.
+on:
+  push:
+    branches-ignore: [gh-pages]
+  workflow_dispatch:
+
+jobs:
+  game:
+    # Ludwright's main after its step 2.12
+    uses: hprewa/ludwright/.github/workflows/game.yml@bd25498230ed66cedb448547283ed24c71e3d2c4
+    permissions:
+      contents: write
+    secrets:
+      BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
