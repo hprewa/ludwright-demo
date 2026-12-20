@@ -13,4 +13,4 @@ here. Each part ends at a gate Harsh checks.
 
 | Part | What gets built | Done when | Harsh checks | Status |
 | --- | --- | --- | --- | --- |
-| 1 Own repo | The demo, its tests and its project files, moved here from Ludwright, with CI that calls Ludwright's game workflow at a pinned commit | A step goes branch, dev link, merge, itch.io from this repo, and itch.io serves this repo's merge | Play the dev build, merge, and see itch.io serve the merge | In progress |
+| 1 Own repo | The demo, its tests and its project files, moved here from Ludwright, with CI that calls Ludwright's game workflow at a pinned commit | A step goes branch, dev link, merge, itch.io from this repo, and itch.io serves this repo's merge; the repo runs at a Ludwright with its process gates (DECISIONS.md only grows at the bottom; main takes green merges only) | Play the dev build, merge, and see itch.io serve the merge | In progress |

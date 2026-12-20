@@ -40,7 +40,8 @@ records it at once:
   it was proven (tests, CI run, dev link) and the pull request. Rewrite "Now". When you have
   checked the previous step's merge and prod, add them to its evidence line.
 - **DECISIONS.md.** One dated line for every non-obvious choice, with why. Never edit or delete
-  an old line: to change a decision, add a new one that says what it replaces.
+  an old line: to change a decision, add a new one that says what it replaces. CI fails if an
+  old line changes (Ludwright's `gates.py decisions`).
 - **PLAN.md.** The part's status when a part starts or ends.
 
 Evidence lines are indented, so the conductor skips them. Don't name Harsh in an open step's own
@@ -81,6 +82,8 @@ changes the commit after the `@`, and its CI must pass with it.
   from the latest `main` before new work.
 - **Keep it simple.** When something is replaced, delete the old code and docs rather than
   leaving them behind with pointers.
+- **main takes green merges only.** A GitHub ruleset lets main change only through a pull
+  request whose checks passed; `python3 .ludwright/tools/gates.py ruleset` checks it.
 
 ## Chat first, then handoffs
 
