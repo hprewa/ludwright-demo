@@ -1,0 +1,4 @@
+crossOriginIsolated=false
+CHECKPOINT START frame=7
+CHECKPOINT READY frame=31
+CHECKPOINT_FAILED PROGRESS not reached within 5 s state={"contract":1,"controls":{"move_right":["Right"]},"frame":345,"input_enabled":true,"progress":{"goal_x":300,"x":0},"screen":"play","session_active":true}

@@ -1,0 +1,82 @@
+{
+ "run_id": "50618616328",
+ "attempt": 1,
+ "repo": "hprewa/ludwright-demo",
+ "branch": "claude/planted-web-only",
+ "commit": "391caae39bb277206b818b6ee551332aae5eaf50",
+ "ludwright": "hprewa/ludwright@55224b86002362f67f8259bbb27a555610eb8361",
+ "jobs": {
+  "tests": "success",
+  "web": "success",
+  "dev": "failure"
+ },
+ "dev_url": "https://hprewa.github.io/ludwright-demo/dev/claude-planted-web-only/",
+ "url": "https://github.com/hprewa/ludwright-demo/actions/runs/50618616328",
+ "recorded": "2026-12-20 11:25 UTC",
+ "verdict": "FAIL",
+ "reason": "web, local, keyboard: PROGRESS not reached within 5 s",
+ "tests": [
+  {
+   "test": "tests/demo_test.gd",
+   "project": "game",
+   "verdict": "PASS",
+   "reason": null,
+   "outcome": "pass",
+   "duration_s": 2.218,
+   "godot": "4.8.stable.official.6b1d9928d",
+   "timeline": [
+    {
+     "name": "START",
+     "frame": 2,
+     "reached": true
+    },
+    {
+     "name": "READY",
+     "frame": 31,
+     "reached": true
+    },
+    {
+     "name": "PROGRESS",
+     "frame": 33,
+     "reached": true
+    },
+    {
+     "name": "COMPLETION",
+     "frame": 122,
+     "reached": true
+    }
+   ],
+   "log": "test1-demo_test.log",
+   "state": "test1-demo_test.state.json"
+  }
+ ],
+ "web": [
+  {
+   "test": "demo_web",
+   "where": "local",
+   "device": "keyboard",
+   "verdict": "FAIL",
+   "reason": "PROGRESS not reached within 5 s",
+   "timeline": [
+    {
+     "name": "START",
+     "frame": 7,
+     "reached": true
+    },
+    {
+     "name": "READY",
+     "frame": 31,
+     "reached": true
+    },
+    {
+     "name": "PROGRESS",
+     "frame": null,
+     "reached": false,
+     "reason": "not reached within 5 s"
+    }
+   ],
+   "log": "web-demo_web-local.log",
+   "screenshot": "web-demo_web-local.png"
+  }
+ ]
+}
