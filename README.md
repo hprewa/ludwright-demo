@@ -10,6 +10,7 @@ to itch.io.
 
 - Play it: https://hprewa.itch.io/ludwright-demo
 - Dev builds, one per branch: https://hprewa.github.io/ludwright-demo/
+- Every CI run, its verdict and why, in the evaluator: https://hprewa.github.io/ludwright-demo/evaluator/
 
 ## What's here
 

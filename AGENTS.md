@@ -68,7 +68,8 @@ with the dev link and, after Harsh merges, checks that itch.io serves the merge.
 `.github/workflows/ludwright.yml` calls Ludwright's game workflow at the pinned commit on every
 push to every branch: the game's tests (`game / tests`), a web export (`game / web`), the dev
 build, played in a browser with the keyboard and on a phone, before and after it is published
-(`game / dev`), and on main, prod on itch.io (`game / prod`). To use a newer Ludwright, a step
+(`game / dev`), and on main, prod on itch.io (`game / prod`). After every run, passed or not,
+`game / record` records it for the evaluator on the Pages site. To use a newer Ludwright, a step
 changes the commit after the `@`, and its CI must pass with it.
 
 ## Git rules
@@ -99,6 +100,8 @@ when he reports back, check it yourself before going on.
 - Code: `hprewa/ludwright-demo` on GitHub. Public, because GitHub Pages needs that on a free plan.
 - Dev builds: GitHub Pages, served from the `gh-pages` branch, which CI writes.
   https://hprewa.github.io/ludwright-demo/ lists them.
+- Evaluator: https://hprewa.github.io/ludwright-demo/evaluator/, every CI run with its verdict,
+  timeline, logs and screenshots. Read a run there, not in the raw results.
 - Prod: https://hprewa.itch.io/ludwright-demo, pushed by butler with the repo's GitHub secret
   `BUTLER_API_KEY`, never in code or chat.
 
