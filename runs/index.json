@@ -1,5 +1,17 @@
 [
  {
+  "run_id": "50618606144",
+  "attempt": 1,
+  "recorded": "2026-12-20 11:23 UTC",
+  "branch": "claude/planted-unknown-checkpoint",
+  "commit": "9920b84a222b4c95d02d59775fb27775d79604c2",
+  "verdict": "REPLAN",
+  "reason": "tests/demo_test.gd: unknown checkpoint FINISHED (use START, READY, PROGRESS, COMPLETION)",
+  "url": "https://github.com/hprewa/ludwright-demo/actions/runs/50618606144",
+  "tests": "0/1",
+  "web": "0/0"
+ },
+ {
   "run_id": "50615195568",
   "attempt": 1,
   "recorded": "2026-12-20 10:51 UTC",
