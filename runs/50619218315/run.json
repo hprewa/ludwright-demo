@@ -1,0 +1,49 @@
+{
+ "run_id": "50619218315",
+ "attempt": 1,
+ "repo": "hprewa/ludwright-demo",
+ "branch": "claude/planted-hang",
+ "commit": "04c1a2ed8163336ea7d8ddc424d08107798c3900",
+ "ludwright": "hprewa/ludwright@740c8bf39e4856546b1cd0532581067329f36246",
+ "jobs": {
+  "tests": "failure",
+  "web": "skipped",
+  "dev": "skipped"
+ },
+ "dev_url": "https://hprewa.github.io/ludwright-demo/dev/claude-planted-hang/",
+ "url": "https://github.com/hprewa/ludwright-demo/actions/runs/50619218315",
+ "recorded": "2026-12-20 11:31 UTC",
+ "verdict": "FAIL",
+ "reason": "tests/demo_test.gd: still running after 60 s",
+ "tests": [
+  {
+   "test": "tests/demo_test.gd",
+   "project": "game",
+   "verdict": "FAIL",
+   "reason": "still running after 60 s",
+   "outcome": "timeout",
+   "duration_s": 60.007,
+   "godot": "4.8.stable.official.6b1d9928d",
+   "timeline": [
+    {
+     "name": "START",
+     "frame": 2,
+     "reached": true
+    },
+    {
+     "name": "READY",
+     "frame": 31,
+     "reached": true
+    },
+    {
+     "name": "PROGRESS",
+     "frame": 33,
+     "reached": true
+    }
+   ],
+   "log": "test1-demo_test.log",
+   "state": "test1-demo_test.state.json"
+  }
+ ],
+ "web": []
+}

@@ -1,5 +1,17 @@
 [
  {
+  "run_id": "50619218315",
+  "attempt": 1,
+  "recorded": "2026-12-20 11:31 UTC",
+  "branch": "claude/planted-hang",
+  "commit": "04c1a2ed8163336ea7d8ddc424d08107798c3900",
+  "verdict": "FAIL",
+  "reason": "tests/demo_test.gd: still running after 60 s",
+  "url": "https://github.com/hprewa/ludwright-demo/actions/runs/50619218315",
+  "tests": "0/1",
+  "web": "0/0"
+ },
+ {
   "run_id": "50619223813",
   "attempt": 1,
   "recorded": "2026-12-20 11:30 UTC",
