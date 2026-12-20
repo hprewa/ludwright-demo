@@ -23,7 +23,7 @@ func _physics_process(delta):
 	if screen == "play" and Input.is_action_pressed("move_right"):
 		x = minf(x + SPEED * delta, GOAL_X)
 		if x >= GOAL_X:
-			screen = "won"
+			pass
 	player.position.x = 20.0 + x
 	label.text = {"title": "Contract demo", "play": "Hold the right arrow key, or touch the screen, to reach the goal", "won": "You win! Delivered by the conductor."}[screen]
 	state.publish({
