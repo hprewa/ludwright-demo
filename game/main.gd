@@ -4,7 +4,7 @@ extends Node2D
 # game) to move the box to the goal.
 
 const SPEED := 200.0
-const GOAL_X := 300.0
+const GOAL_X := 511.0  # the box (20 from the left, 40 wide) stops against the goal at 571
 const TITLE_FRAMES := 30
 
 var frames := 0
