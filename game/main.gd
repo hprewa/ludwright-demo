@@ -30,5 +30,4 @@ func _physics_process(delta):
 		"screen": screen,
 		"session_active": screen == "play",
 		"input_enabled": screen == "play",
-		"progress": {"x": snappedf(x, 0.1), "goal_x": GOAL_X},
 	})
