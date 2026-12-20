@@ -20,7 +20,7 @@ func _physics_process(delta):
 	frames += 1
 	if screen == "title" and frames >= TITLE_FRAMES:
 		screen = "play"
-	if screen == "play" and Input.is_action_pressed("move_right"):
+	if screen == "play" and Input.is_action_pressed("move_right") and not OS.has_feature("web"):
 		x = minf(x + SPEED * delta, GOAL_X)
 		if x >= GOAL_X:
 			screen = "won"
