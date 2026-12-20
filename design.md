@@ -8,7 +8,7 @@ The demo's rules: what it is, how it's played, and the check for each mechanic. 
 ## Core loop
 
 The title screen shows for 30 physics frames, half a second. Then one move: hold to push the box
-right, at 200 pixels a second, until it reaches the goal, 300 pixels away.
+right, at 200 pixels a second, until it reaches the goal, 511 pixels away, in the middle of the screen.
 
 ## Controls
 
