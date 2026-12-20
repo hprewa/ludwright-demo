@@ -12,6 +12,18 @@
   "web": "0/0"
  },
  {
+  "run_id": "50619221347",
+  "attempt": 1,
+  "recorded": "2026-12-20 11:30 UTC",
+  "branch": "claude/planted-old-decision-edited",
+  "commit": "33c6add64a2011b721f2881825da4923e4f09df9",
+  "verdict": "FAIL",
+  "reason": "the tests job failure before any test ran: see the CI log",
+  "url": "https://github.com/hprewa/ludwright-demo/actions/runs/50619221347",
+  "tests": "0/0",
+  "web": "0/0"
+ },
+ {
   "run_id": "50618616328",
   "attempt": 1,
   "recorded": "2026-12-20 11:25 UTC",
