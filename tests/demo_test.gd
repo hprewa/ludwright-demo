@@ -8,4 +8,4 @@ func plan() -> void:
 	# Nothing has moved before the key is pressed, so progress can only come from the key.
 	checkpoint("READY", func(): return state.session_active and state.input_enabled and state.progress.x == 0, 120)
 	checkpoint("PROGRESS", func(): return state.progress.x > 0, 60, func(): press("move_right"))
-	checkpoint("COMPLETION", func(): return state.screen == "won" and not state.session_active, 300)
+	checkpoint("FINISHED", func(): return state.screen == "won" and not state.session_active, 300)
