@@ -1,0 +1,179 @@
+{
+ "run_id": "50614499615",
+ "attempt": 1,
+ "repo": "hprewa/ludwright-demo",
+ "branch": "claude/part1-3-pin-ludwright-at-its",
+ "commit": "7c800b8ee3603a6da94211e3942a0b3b5f420a50",
+ "ludwright": "hprewa/ludwright@55224b86002362f67f8259bbb27a555610eb8361",
+ "jobs": {
+  "tests": "success",
+  "web": "success",
+  "dev": "success"
+ },
+ "dev_url": "https://hprewa.github.io/ludwright-demo/dev/claude-part1-3-pin-ludwright-at-its/",
+ "url": "https://github.com/hprewa/ludwright-demo/actions/runs/50614499615",
+ "recorded": "2026-12-20 10:44 UTC",
+ "verdict": "PASS",
+ "reason": null,
+ "tests": [
+  {
+   "test": "tests/demo_test.gd",
+   "project": "game",
+   "verdict": "PASS",
+   "reason": null,
+   "outcome": "pass",
+   "duration_s": 2.219,
+   "godot": "4.8.stable.official.6b1d9928d",
+   "timeline": [
+    {
+     "name": "START",
+     "frame": 2,
+     "reached": true
+    },
+    {
+     "name": "READY",
+     "frame": 31,
+     "reached": true
+    },
+    {
+     "name": "PROGRESS",
+     "frame": 33,
+     "reached": true
+    },
+    {
+     "name": "COMPLETION",
+     "frame": 122,
+     "reached": true
+    }
+   ],
+   "log": "test1-demo_test.log",
+   "state": "test1-demo_test.state.json"
+  }
+ ],
+ "web": [
+  {
+   "test": "demo_web",
+   "where": "live",
+   "device": "phone",
+   "verdict": "PASS",
+   "reason": null,
+   "timeline": [
+    {
+     "name": "START",
+     "frame": 10,
+     "reached": true
+    },
+    {
+     "name": "READY",
+     "frame": 30,
+     "reached": true
+    },
+    {
+     "name": "PROGRESS",
+     "frame": 63,
+     "reached": true
+    },
+    {
+     "name": "COMPLETION",
+     "frame": 152,
+     "reached": true
+    }
+   ],
+   "log": "web-demo_web-live-phone.log",
+   "screenshot": "web-demo_web-live-phone.png"
+  },
+  {
+   "test": "demo_web",
+   "where": "live",
+   "device": "keyboard",
+   "verdict": "PASS",
+   "reason": null,
+   "timeline": [
+    {
+     "name": "START",
+     "frame": 10,
+     "reached": true
+    },
+    {
+     "name": "READY",
+     "frame": 31,
+     "reached": true
+    },
+    {
+     "name": "PROGRESS",
+     "frame": 53,
+     "reached": true
+    },
+    {
+     "name": "COMPLETION",
+     "frame": 143,
+     "reached": true
+    }
+   ],
+   "log": "web-demo_web-live.log",
+   "screenshot": "web-demo_web-live.png"
+  },
+  {
+   "test": "demo_web",
+   "where": "local",
+   "device": "phone",
+   "verdict": "PASS",
+   "reason": null,
+   "timeline": [
+    {
+     "name": "START",
+     "frame": 10,
+     "reached": true
+    },
+    {
+     "name": "READY",
+     "frame": 30,
+     "reached": true
+    },
+    {
+     "name": "PROGRESS",
+     "frame": 63,
+     "reached": true
+    },
+    {
+     "name": "COMPLETION",
+     "frame": 155,
+     "reached": true
+    }
+   ],
+   "log": "web-demo_web-local-phone.log",
+   "screenshot": "web-demo_web-local-phone.png"
+  },
+  {
+   "test": "demo_web",
+   "where": "local",
+   "device": "keyboard",
+   "verdict": "PASS",
+   "reason": null,
+   "timeline": [
+    {
+     "name": "START",
+     "frame": 10,
+     "reached": true
+    },
+    {
+     "name": "READY",
+     "frame": 30,
+     "reached": true
+    },
+    {
+     "name": "PROGRESS",
+     "frame": 52,
+     "reached": true
+    },
+    {
+     "name": "COMPLETION",
+     "frame": 140,
+     "reached": true
+    }
+   ],
+   "log": "web-demo_web-local.log",
+   "screenshot": "web-demo_web-local.png"
+  }
+ ]
+}
