@@ -1,0 +1,55 @@
+{
+ "run_id": "50618612473",
+ "attempt": 1,
+ "repo": "hprewa/ludwright-demo",
+ "branch": "claude/planted-never-wins",
+ "commit": "cb9f86ec4991826ce009e1bc6438f94b9342f005",
+ "ludwright": "hprewa/ludwright@55224b86002362f67f8259bbb27a555610eb8361",
+ "jobs": {
+  "tests": "failure",
+  "web": "skipped",
+  "dev": "skipped"
+ },
+ "dev_url": "https://hprewa.github.io/ludwright-demo/dev/claude-planted-never-wins/",
+ "url": "https://github.com/hprewa/ludwright-demo/actions/runs/50618612473",
+ "recorded": "2026-12-20 11:24 UTC",
+ "verdict": "FAIL",
+ "reason": "tests/demo_test.gd: COMPLETION not reached within 300 frames",
+ "tests": [
+  {
+   "test": "tests/demo_test.gd",
+   "project": "game",
+   "verdict": "FAIL",
+   "reason": "COMPLETION not reached within 300 frames",
+   "outcome": "fail",
+   "duration_s": 5.777,
+   "godot": "4.8.stable.official.6b1d9928d",
+   "timeline": [
+    {
+     "name": "START",
+     "frame": 2,
+     "reached": true
+    },
+    {
+     "name": "READY",
+     "frame": 31,
+     "reached": true
+    },
+    {
+     "name": "PROGRESS",
+     "frame": 33,
+     "reached": true
+    },
+    {
+     "name": "COMPLETION",
+     "frame": null,
+     "reached": false,
+     "reason": "not reached within 300 frames"
+    }
+   ],
+   "log": "test1-demo_test.log",
+   "state": "test1-demo_test.state.json"
+  }
+ ],
+ "web": []
+}

@@ -1,5 +1,17 @@
 [
  {
+  "run_id": "50618612473",
+  "attempt": 1,
+  "recorded": "2026-12-20 11:24 UTC",
+  "branch": "claude/planted-never-wins",
+  "commit": "cb9f86ec4991826ce009e1bc6438f94b9342f005",
+  "verdict": "FAIL",
+  "reason": "tests/demo_test.gd: COMPLETION not reached within 300 frames",
+  "url": "https://github.com/hprewa/ludwright-demo/actions/runs/50618612473",
+  "tests": "0/1",
+  "web": "0/0"
+ },
+ {
   "run_id": "50618609401",
   "attempt": 1,
   "recorded": "2026-12-20 11:23 UTC",
