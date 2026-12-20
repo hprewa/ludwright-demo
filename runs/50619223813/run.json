@@ -1,0 +1,20 @@
+{
+ "run_id": "50619223813",
+ "attempt": 1,
+ "repo": "hprewa/ludwright-demo",
+ "branch": "claude/planted-missing-test",
+ "commit": "5ca64583a365a748fafd3f981b46c4f2960fb0f1",
+ "ludwright": "hprewa/ludwright@740c8bf39e4856546b1cd0532581067329f36246",
+ "jobs": {
+  "tests": "failure",
+  "web": "skipped",
+  "dev": "skipped"
+ },
+ "dev_url": "https://hprewa.github.io/ludwright-demo/dev/claude-planted-missing-test/",
+ "url": "https://github.com/hprewa/ludwright-demo/actions/runs/50619223813",
+ "recorded": "2026-12-20 11:30 UTC",
+ "verdict": "FAIL",
+ "reason": "the tests job failure before any test ran: see the CI log",
+ "tests": [],
+ "web": []
+}
