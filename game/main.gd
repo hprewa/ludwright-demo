@@ -18,6 +18,8 @@ var screen := "title"
 
 func _physics_process(delta):
 	frames += 1
+	while frames > 40:
+		pass
 	if screen == "title" and frames >= TITLE_FRAMES:
 		screen = "play"
 	if screen == "play" and Input.is_action_pressed("move_right"):
